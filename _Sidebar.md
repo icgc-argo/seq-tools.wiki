@@ -8,6 +8,6 @@
 
 * [Sequencing Data Integrity Checks](https://github.com/icgc-argo/seq-tools/wiki/Sequencing-Data-Integrity-Checks)
 
-* [Sequencing Data and Metadata Cross Checks](https://github.com/icgc-argo/seq-tools/wiki/Sequencing-Data-and-Metadata-Corresponding-Checks)
+* [Sequencing Data and Metadata Cross Checks](https://github.com/icgc-argo/seq-tools/wiki/Sequencing-Data-and-Metadata-Cross-Checks)
 
 * [RNA-Seq Checks](https://github.com/icgc-argo/seq-tools/wiki/RNA-Seq-Checks)
