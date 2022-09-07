@@ -1,7 +1,7 @@
 **Validation Script**|**Validation Rule**|**Note**
 :-----:|:-----:|:-----:
-c690\_check\_strand\_specificity\_in\_bam| | 
-c691\_check\_strand\_specificity\_in\_fastq| | 
+c690\_check\_strand\_specificity\_in\_bam|If `experiment_strategy==RNA-seq`,<Br>verifies `library_strandedness` matches alignment in BAMs| 
+c691\_check\_strand\_specificity\_in\_fastq|If `experiment_strategy==RNA-seq`,<Br>verifies `library_strandedness` matches alignment in subsampled and aligned FASTQs| 
 
 
 
