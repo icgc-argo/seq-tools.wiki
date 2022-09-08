@@ -2,6 +2,12 @@
 
 * [Home](https://github.com/icgc-argo/seq-tools/wiki)
 
+**Installation**
+
+* [Install the Client from Command Line](https://github.com/icgc-argo/seq-tools/wiki/Install-the-Client-from-Command-Line)
+
+* [Install the Client from Docker](https://github.com/icgc-argo/seq-tools/wiki/Install-the-Client-from-Docker)
+
 **Seq-tools Validation Checks Category**
 
 * [Metadata General Sanity Checks](https://github.com/icgc-argo/seq-tools/wiki/Metadata-General-Sanity-Checks)
