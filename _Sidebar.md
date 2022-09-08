@@ -11,3 +11,7 @@
 * [Sequencing Data and Metadata Cross Checks](https://github.com/icgc-argo/seq-tools/wiki/Sequencing-Data-and-Metadata-Cross-Checks)
 
 * [RNA-Seq Checks](https://github.com/icgc-argo/seq-tools/wiki/RNA-Seq-Checks)
+
+**Validation Report**
+
+* [Understanding the Validation Report](https://github.com/icgc-argo/seq-tools/wiki/Understanding-the-Validation-Report)
